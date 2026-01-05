@@ -1,4 +1,4 @@
-# PGDP5K
+# PGDP5K and GeoEval
 PGDP5K AND GeoEval
 https://nlpr.ia.ac.cn/databases/CASIA-PGDP5K/PGDP5K.zip
 
